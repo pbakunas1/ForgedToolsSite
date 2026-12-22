@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Vermont · Turf Fiction</title><style>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Vermont · Turf Fiction</title><link rel="canonical" href="https://forgedtools.ai/flyover/vermont/"><style>
 *{box-sizing:border-box}body{margin:0;overflow:hidden;background:#1c302d;color:#fff9eb;font:15px -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;user-select:none}
 #world,.veil,#loading{position:fixed;inset:0;width:100%;height:100%;touch-action:none}
 #world{cursor:grab}#world:active{cursor:grabbing}.veil{pointer-events:none;background:linear-gradient(#081a2390,transparent 23%,transparent 58%,#071612bb 96%)}
@@ -49,15 +49,15 @@ dialog{color:#fcf6e9;border:1px solid #fff3;border-radius:22px;padding:24px;back
 <header><div class="brand"><svg width="42" height="51" viewBox="0 0 42 51" fill="none" stroke="#ffe2a6" stroke-width="1.6" aria-hidden="true"><path d="M21 31V3l15 5-15 6M3 37q8-11 15-8t21 5M3 42q9-6 18-3t18-1M8 46q6-3 13-1t13-1"/></svg><div><small>Turf Fiction</small>Vermont</div></div>
 <div class="row"><button id="home">Valley</button><button id="map"><span class="wide">Course </span>Map</button><button class="round" id="help" aria-label="Controls">?</button></div></header>
 <div id="notice" hidden></div><div id="joy"><i></i></div><div id="rise"><button class="round" id="up" aria-label="Climb">+</button><button class="round" id="down" aria-label="Descend">−</button></div>
-<footer><div><div class="nav" id="nav"><button class="round" id="prev" aria-label="Previous hole">‹</button><select id="hole" aria-label="Choose hole"></select><button class="round" id="next" aria-label="Next hole">›</button></div><h1 id="name"></h1><div id="read"></div></div>
-<div class="stack"><div class="row"><button id="play" class="primary">▶ &nbsp; Fly hole</button><button id="tee">Tee</button><button id="green">Green</button><button id="finish" hidden>Finish</button><button id="walk">Walk</button></div><div class="row" id="seekrow"><input type="range" step="1" min="0" max="1000" value="0" id="seek" aria-label="Flight position"><span id="clock">0:00</span></div></div></footer>
-<dialog id="dlg" aria-labelledby="heading"><div class="row"><h2 id="heading">Course map</h2><button class="round" id="close" aria-label="Close">×</button></div><div id="finder"><canvas id="chart" width="600" height="520" aria-label="Choose a hole by its numbered marker"></canvas><div id="list"></div></div>
+<footer><div><div class="nav" id="nav"><button class="round" id="prev" aria-label="Previous golf hole">‹</button><select id="hole" aria-label="Choose golf hole"></select><button class="round" id="next" aria-label="Next golf hole">›</button></div><h1 id="name"></h1><div id="read"></div></div>
+<div class="stack"><div class="row"><button id="play" class="primary">▶ &nbsp; Fly golf hole</button><button id="tee">Tee</button><button id="green">Green</button><button id="finish" hidden>Finish</button><button id="walk">Walk</button></div><div class="row" id="seekrow"><input type="range" step="1" min="0" max="1000" value="0" id="seek" aria-label="Flight position"><span id="clock">0:00</span></div></div></footer>
+<dialog id="dlg" aria-labelledby="heading"><div class="row"><h2 id="heading">Course map</h2><button class="round" id="close" aria-label="Close">×</button></div><div id="finder"><canvas id="chart" width="600" height="520" aria-label="Choose a golf hole by its numbered marker"></canvas><div id="list"></div></div>
 <div id="helpText">
 <div class="devices" role="group" aria-label="Control guide">
 <button type="button" id="keysGuide" aria-controls="keysList" aria-pressed="true">Keyboard &amp; mouse</button>
 <button type="button" id="touchGuide" aria-controls="touchList" aria-pressed="false">Touch</button>
 </div>
-<p>Pick a hole on the <b>Map</b> and select <b>Fly hole</b>. Drag the timeline to skip ahead or back.</p>
+<p>Pick a golf hole on the <b>Map</b> and select <b>Fly golf hole</b>. Drag the timeline to skip ahead or back.</p>
 <dl id="keysList">
 <div><dt><kbd>W</kbd> <kbd>S</kbd></dt><dd>Move forward or back</dd></div>
 <div><dt><kbd>A</kbd> <kbd>D</kbd></dt><dd>Move left or right</dd></div>
@@ -66,7 +66,7 @@ dialog{color:#fcf6e9;border:1px solid #fff3;border-radius:22px;padding:24px;back
 <div><dt><kbd>Left Shift</kbd></dt><dd>Hold while moving for 3× speed</dd></div>
 <div><dt><kbd>Space</kbd></dt><dd>Play or pause the flight</dd></div>
 <div><dt><kbd>F</kbd></dt><dd>Switch between Walk and Rise</dd></div>
-<div><dt><kbd>P</kbd> <kbd>N</kbd></dt><dd>Previous or next hole</dd></div>
+<div><dt><kbd>P</kbd> <kbd>N</kbd></dt><dd>Previous or next golf hole</dd></div>
 <div><dt><kbd>M</kbd> <kbd>Esc</kbd></dt><dd>Open the map or close a panel</dd></div>
 </dl>
 <dl id="touchList" hidden>
@@ -74,12 +74,12 @@ dialog{color:#fcf6e9;border:1px solid #fff3;border-radius:22px;padding:24px;back
 <div><dt>Drag the view</dt><dd>Look around with your other thumb. This pauses flight.</dd></div>
 <div><dt><kbd>+</kbd> <kbd>−</kbd></dt><dd>Tap or hold to go up or down.</dd></div>
 <div><dt>Walk / Rise</dt><dd>Switch between eye level and a higher view.</dd></div>
-<div><dt>Fly hole / Pause</dt><dd>Tap to play or pause.</dd></div>
-<div><dt><kbd>‹</kbd> <kbd>›</kbd></dt><dd>Previous or next hole.</dd></div>
+<div><dt>Fly golf hole / Pause</dt><dd>Tap to play or pause.</dd></div>
+<div><dt><kbd>‹</kbd> <kbd>›</kbd></dt><dd>Previous or next golf hole.</dd></div>
 </dl>
 <p><b>Tee</b> and <b>Green</b> jump to either end. <b>Valley</b> shows the course.</p>
 <div class="qualityRow"><label for="quality">Terrain quality</label><select id="quality"><option value="auto">Auto</option><option value="high">High</option><option value="mobile">Mobile</option></select></div>
-<p class="note">The flight on 18 ends looking back over the bridge. Select Finish to jump there. Auto saves memory on phones. Yardage follows the hole. Pin distance is direct.</p>
+<p class="note">The flight on 18 ends looking back over the bridge. Select Finish to jump there. Auto saves memory on phones. Yardage follows the golf hole. Pin distance is direct.</p>
 </div></dialog>
 <div id="loading"><div><h2>Vermont</h2><p id="msg">Opening the valley…</p></div></div>
 <script>
@@ -887,7 +887,7 @@ let h,route,duration,t=0,playing=false,mode='',dirty=true,walking=false,stick={x
 const P=cam.position,time=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
 function look(pos,target){P.copy(pos);const d=target.clone().sub(P);yaw=Math.atan2(-d.x,-d.z);pitch=Math.atan2(d.y,Math.hypot(d.x,d.z));dirty=true}
 function pickMode(m){mode=m;walking=m==='walk';$('walk').textContent=walking?'Rise':'Walk';for(const s of ['tee','green','walk','home','finish'])$(s).classList.toggle('active',s===m);dirty=true}
-function play(on){playing=on;$('play').textContent=on?'Ⅱ   Pause':t>=1?'▶   Replay':t>0?'▶   Resume':'▶   Fly hole';dirty=true}
+function play(on){playing=on;$('play').textContent=on?'Ⅱ   Pause':t>=1?'▶   Replay':t>0?'▶   Resume':'▶   Fly golf hole';dirty=true}
 function sample(u){return route.getPointAt(clamp(u,0,1))}
 function focusLens(lens){
  const fov=2*Math.atan(18/(lens*Math.min(1.78,cam.aspect)))*180/Math.PI;
@@ -977,7 +977,7 @@ function free(){if(playing)play(false);if(!walking&&mode!=='')pickMode('');dirty
 function altitude(d){free();pickMode('');const ground=height(P.x,-P.z);P.y=clamp(P.y+d,ground+1.72,ground+330)}
 function move(dx,dz){free();const z=height(P.x,-P.z),a=P.y-z;P.x=clamp(P.x+Math.cos(yaw)*dx-Math.sin(yaw)*dz,-1490,1490);P.z=clamp(P.z-Math.sin(yaw)*dx-Math.cos(yaw)*dz,-1390,1190);const floor=height(P.x,-P.z);P.y=walking?walkFloor(P.x,-P.z)+1.72:Math.max(floor+1.72,P.y+(floor-z)*clamp((9-a)/7,0,1))}
 for(const q of holes){
- sel.add(new Option('Hole '+String(q.n).padStart(2,'0')+' / 18',q.n));let btn=document.createElement('button');btn.textContent=q.n+'  '+q.name;btn.onclick=()=>choose(q.n);$('list').append(btn)}
+ sel.add(new Option('Golf hole '+String(q.n).padStart(2,'0')+' / 18',q.n));let btn=document.createElement('button');btn.textContent=q.n+'  '+q.name;btn.onclick=()=>choose(q.n);$('list').append(btn)}
 sel.onchange=()=>choose(+sel.value);$('prev').onclick=()=>choose(h.n-1);$('next').onclick=()=>choose(h.n+1);
 $('home').onclick=()=>preset('home');$('walk').onclick=()=>preset(walking?'rise':'walk');$('play').onclick=toggle;
 for(let id of ['tee','green'])$(id).onclick=()=>preset(id)
