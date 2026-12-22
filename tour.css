@@ -1,4 +1,5 @@
 #course-tours{--forest:#15382d;--oat:#fcf7eb}
+#course-tours :is(.player,.status,button),#course-tours button *{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 #course-tours button{cursor:pointer;font:inherit}
 #course-tours .intro{display:flex;align-items:flex-end;justify-content:space-between;gap:26px;padding-block:clamp(32px,5vw,68px) 32px}
 #course-tours .intro>p{max-width:405px;margin:0 0 4px;color:var(--soft)}
