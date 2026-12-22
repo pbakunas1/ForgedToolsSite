@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fly over Saltcairn and Vermont, two 3D courses with 18 golf holes each.">
+  <title>Course flyovers | Forged Tools</title>
+  <link rel="canonical" href="https://forgedtools.ai/flyovers">
+  <link rel="icon" href="assets/brand/favicon.png">
+  <link rel="stylesheet" href="edition.css?v=022">
+  <link rel="stylesheet" href="tour.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Forged Tools home">
+        <img src="assets/brand/tf-mark-cream.png" alt="" width="38" height="38">
+        <span class="brand-name">Forged Tools<small>Turf Fiction edition</small></span>
+      </a>
+      <nav aria-label="Primary navigation"><a href="prints.html">Prints</a><a href="order.html">Inquire</a><a href="clubs.html">For clubs</a><a href="flyovers.html" aria-current="page">Flyovers</a><a href="coloring-books.html">Coloring books</a></nav>
+    </div>
+  </header>
+  <main id="course-tours">
+    <section class="wrap intro">
+      <div><p class="cap">Turf Fiction &nbsp; / &nbsp; Course tours</p><h1>From the first tee</h1></div>
+      <p>Fly over 36 golf holes across two fictional courses. Pause above a landing area, walk to the flag or step inside the Saltcairn clubhouse.</p>
+    </section>
+    <section class="wrap">
+      <nav class="switch" aria-label="Choose a course">
+        <button type="button" data-course="saltcairn" aria-pressed="true">Saltcairn Golf Links</button>
+        <button type="button" data-course="vermont" aria-pressed="false">Vermont</button>
+      </nav>
+      <div class="player">
+        <div class="scenery">
+          <img id="land" src="assets/flyover/links.jpg" alt="The 17th green perched above the sea at Saltcairn">
+          <div class="legend">
+            <p class="cap" id="region">Coastal links &nbsp; / &nbsp; 18 golf holes</p>
+            <h2 id="destination">Saltcairn Golf Links</h2>
+            <p id="line">Follow the cliff edge to Triangle, the seventeenth green.</p>
+            <button class="launch" id="launch" type="button"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3 1L15 8 3 15Z"/></svg> <span>Explore Saltcairn</span></button>
+          </div>
+        </div>
+        <div id="flight"></div>
+      </div>
+      <div class="status" hidden><span id="now"></span><div><button type="button" id="expand">Full screen</button><button type="button" id="closeTour">Close tour ×</button></div></div>
+      <div class="tour-notes">
+        <p><strong>Fly over a golf hole</strong> Pick a number and press Fly golf hole. Drag the timeline to revisit the approach.</p>
+        <p><strong>Explore on foot</strong> Choose Walk. Drag to look around and move with W A S D or the touch stick.</p>
+      </div>
+    </section>
+    <section class="wrap details">
+      <p class="cap" id="detailTag">Beyond the 18th</p>
+      <h2 id="detailTitle">Inside the clubhouse</h2>
+      <div class="visits">
+        <button type="button" id="one"><img src="assets/flyover/lounge.jpg" alt=""><span>Fireside lounge <b>360° ↗</b></span></button>
+        <button type="button" id="two"><img src="assets/flyover/shop.jpg" alt=""><span>Pro shop <b>360° ↗</b></span></button>
+      </div>
+    </section>
+    <section class="band tint" id="printlink"><div class="wrap two"><div><h2>Have a real golf hole in mind?</h2><p>These tours are fictional. Tell us about a golf hole you play, and we’ll explore a personal print of it.</p></div><div class="actions"><a class="btn" href="order.html#personal">Start an inquiry</a><a class="btn quiet" href="prints.html">Compare styles</a></div></div></section>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <p>© 2026 Forged Tools LLC · <a href="mailto:hello@forgedtools.ai">hello@forgedtools.ai</a></p>
+      <nav aria-label="Footer navigation">
+        <a href="index.html#software">Software</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="tour.js?v=020"></script>
+</body>
+</html>
